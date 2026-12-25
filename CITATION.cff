@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them using this metadata."
+type: software
+title: "Machine Learning with Swift"
+abstract: "Tutorials and source code loosely based on the book Machine Learning with Swift: Artificial Intelligence for iOS."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/SwiftMLBook"
+license: MIT
+keywords:
+  - "machine learning"
+  - "Swift"
+  - "iOS"
